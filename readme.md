@@ -1,10 +1,12 @@
 # Portfolio-Simple
 
-This is a simple, modern personal portfolio website for **Syed Tavasul Mehdi Shah**, built with:
+This is a simple, modern personal portfolio website, built with:
 
 - HTML5  
 - Tailwind CSS  
 - JavaScript for interactivity (mobile menu, email copy alert)  
+
+View this site: https://portfolio-tau-three-26.vercel.app/
 
 ---
 
@@ -39,3 +41,4 @@ You can deploy this site for free on platforms like:
 
 Feel free to reach me via email: tavasulmehdi23@gmail.com  
 LinkedIn: https://www.linkedin.com/in/tavasul-mehdi
+
